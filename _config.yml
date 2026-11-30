@@ -21,9 +21,9 @@ twitter_tweet_button: true
 # disqus_short_name: ferransalguero
 # disqus_show_comment_count: true
 
-# Google Analytics (GA4). Universal Analytics (UA-*) was shut down 2023-07-01.
-# Create a GA4 property and paste its Measurement ID (G-XXXXXXXXXX) below to re-enable analytics.
-google_analytics_tracking_id:
+# Google Analytics (GA4) through the shared GeekNite loader (_includes/google_analytics.html).
+# Set to false to stop loading it; /privacy/ declares it, so update that page too.
+gn_analytics: true
 
 
 #

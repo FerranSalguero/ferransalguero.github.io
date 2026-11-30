@@ -1,9 +1,8 @@
-{% if site.google_analytics_tracking_id %}
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics_tracking_id }}"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', '{{ site.google_analytics_tracking_id }}');
-</script>
+{% if site.gn_analytics %}
+<!-- GA4 through the shared GeekNite loader: same measurement id as the GeekNite
+     sites (hostname separates this one in reports), Consent Mode v2 with storage
+     denied by default in the EEA/UK/CH, no hits from localhost, bots or automated
+     browsers, and the ?gn-analytics=off opt-out. Declared in /privacy/. -->
+<link rel="preconnect" href="https://blog.geeknite.com">
+<script async src="https://blog.geeknite.com/assets/js/gn-analytics.js?v=2"></script>
 {% endif %}
