@@ -1,9 +1,5 @@
 <!DOCTYPE HTML>
-{% if site.lang %}
-<html lang="{{ site.lang }}">
-{% else %}
-<html>
-{% endif %}
+<html lang="{{ page.lang | default: layout.lang | default: site.lang | default: 'en' }}">
 <head>
     <meta http-equiv="content-type" content="text/html; charset=UTF-8">
 	<meta charset="utf-8">

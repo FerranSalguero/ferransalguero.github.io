@@ -1,3 +1,6 @@
+---
+lang: ca
+---
 {% include head.html %}
 
 <body data-spy="scroll" data-offset="60" data-target="#main-navbar">
@@ -12,7 +15,7 @@
 						<span class="icon-bar"></span>
 						<span class="icon-bar"></span>
 					</button>
-					<h1><a href="/cat/" class="navbar-brand"><span><img height="52" src="/images/logo-nav.png" />Ferran Salguero</span></a></h1>
+					<div class="h1-brand"><a href="/cat/" class="navbar-brand"><span><img height="52" src="/images/logo-nav.png" alt="" />Ferran Salguero</span></a></div>
 				</div>
 				<nav class="collapse navbar-collapse bs-navbar-collapse" role="navigation">
 					<ul class="nav navbar-nav" id="main-nav" data-selected="{{ page.selected-nav }}">
@@ -23,16 +26,18 @@
                   </ul>
                   <ul class="nav navbar-nav navbar-right">
                    <li><a href="/" data-toggle="tooltip" title="English version" data-placement="bottom">en</a></li>
-                   <li><a rel="profile" data-toggle="tooltip" href="https://twitter.com/FerranSalguero" title="Segueix-me a Twitter @FerranSalguero" data-placement="bottom"><i class="fa fa-twitter"></i></a></li>
-                   <li><a rel="profile" data-toggle="tooltip" href="https://es.linkedin.com/in/FerranSalguero" title="Conecta amb mi a LinkeIn" data-placement="bottom"><i class="fa fa-linkedin"></i></a></li>
-                   <li><a rel="profile" data-toggle="tooltip" href="{{ site.github.owner_url }}" title="Alguns dels meus treballs a GitHub" data-placement="bottom"><i class="fa fa-github"></i></a></li>
+                   <li><a rel="profile" data-toggle="tooltip" href="https://twitter.com/FerranSalguero" title="Segueix-me a Twitter @FerranSalguero" data-placement="bottom" aria-label="Twitter"><i class="fa fa-twitter"></i></a></li>
+                   <li><a rel="profile" data-toggle="tooltip" href="https://es.linkedin.com/in/FerranSalguero" title="Conecta amb mi a LinkeIn" data-placement="bottom" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a></li>
+                   <li><a rel="profile" data-toggle="tooltip" href="{{ site.github.owner_url }}" title="Alguns dels meus treballs a GitHub" data-placement="bottom" aria-label="GitHub"><i class="fa fa-github"></i></a></li>
                </ul>
            </nav>
 
        </div>
    </header>
 
+<main id="main">
    {{ content }}
+</main>
 
    <div class="push"></div>
 
