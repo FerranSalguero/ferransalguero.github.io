@@ -3,15 +3,16 @@ layout: article
 selected-nav: portfolio
 tag: working
 title: GeekNite
-subtitle: Blog and price comparators
+subtitle: Collaboration and technical support
 project-url: https://www.geeknite.com/
 priority: 1
 icon: bicycle
 ---
 
-[GeekNite](https://www.geeknite.com/) is my blog about cycling gear, board games and PC hardware,
-running since 2013. Next to it I build small price comparators that track specs and prices
-across shops, so a buying decision takes one page instead of twenty tabs.
+[GeekNite](https://www.geeknite.com/) is a blog about cycling gear, board games and PC hardware,
+running since 2013. I collaborate with it as its technical support: I build and run the site and
+its hosting, and the small price comparators that track specs and prices across shops, so a
+buying decision takes one page instead of twenty tabs.
 
 Comparators
 -----------
