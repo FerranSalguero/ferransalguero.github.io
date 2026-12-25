@@ -1,28 +1,29 @@
 ---
 ---
 
-$ ->
-  $('#main-nav li a').click (event) ->
-    that = $(this)
-    return if window.location.pathname != that.attr('href').split("#")[0]
-    event.preventDefault()
-    $($(this).attr('data-target'))[0].scrollIntoView()
-    scrollBy(0, -60)
+all = (selector) -> document.querySelectorAll selector
 
-  $('[data-toggle="tooltip"]').tooltip()
-  
-  $(window).scroll ->
-    if $(this).scrollTop() != 0
-      $('#back-to-top').fadeIn();
-    else
-      $('#back-to-top').fadeOut();
+toggle = document.querySelector '.navbar-toggle'
+if toggle
+  toggle.addEventListener 'click', ->
+    open = document.querySelector(toggle.getAttribute('data-target')).classList.toggle 'in'
+    toggle.setAttribute 'aria-expanded', String(open)
 
-  $("#back-to-top").click ->
-    $('body,html').animate({
-      scrollTop: 0
-      }, 600)
+top = document.getElementById 'back-to-top'
+if top
+  window.addEventListener 'scroll', ->
+    top.style.display = if window.pageYOffset != 0 then 'block' else 'none'
+  top.addEventListener 'click', -> window.scrollTo top: 0, behavior: 'smooth'
 
-  selected = $("#main-nav").attr("data-selected")
-  return if !selected
-  $("#main-nav > li[data-id='" + selected + "']").addClass("active")
-    
+# Portfolio grid size buttons
+for button in all('[data-cols]')
+  do (button) ->
+    button.addEventListener 'click', ->
+      for project in all('#portfolio-items .project')
+        project.classList.remove 'col-sm-3', 'col-sm-4', 'col-sm-6'
+        project.classList.add button.getAttribute('data-cols')
+
+nav = document.getElementById 'main-nav'
+selected = nav and nav.getAttribute('data-selected')
+if selected
+  item.classList.add 'active' for item in all("#main-nav > li[data-id='" + selected + "']")

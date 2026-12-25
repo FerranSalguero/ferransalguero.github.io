@@ -16,7 +16,8 @@ gaOptout = ->
   document.cookie = disableStr + '=true; expires=Thu, 31 Dec 2099 23:59:59 UTC; path=/'
   window[disableStr] = true
 
-$ ->
-  $('#opt-button').click ->
+button = document.getElementById 'opt-button'
+if button
+  button.addEventListener 'click', ->
     gaOptout()
     alert 'done'

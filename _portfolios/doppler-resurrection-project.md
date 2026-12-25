@@ -14,8 +14,8 @@ priority: 3
 <div class="row">
     <div class="col-xs-12">
         <div class="btn-group" role="group">
-        <a class="btn" href="https://github.com/FerranSalguero/Doppler" title="Project page" data-toggle="tooltip"><i class="fa fa-github fa-3x"></i></a>
-        <a class="btn" href="https://github.com/FerranSalguero/Doppler/releases" title="Releases" data-toggle="tooltip"><i class="fa fa-tag fa-3x"></i></a>
+        <a class="btn" href="https://github.com/FerranSalguero/Doppler" title="Project page"><i class="fa fa-github fa-3x"></i></a>
+        <a class="btn" href="https://github.com/FerranSalguero/Doppler/releases" title="Releases"><i class="fa fa-tag fa-3x"></i></a>
         </div>
     </div>
 </div>

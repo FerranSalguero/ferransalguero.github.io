@@ -1,12 +1,12 @@
 {% include head.html %}
 
-<body data-spy="scroll" data-offset="60" data-target="#main-navbar">
+<body>
 
 	<div class="wrapper">
 		<header role="banner" class="navbar navbar-fixed-top">
 			<div class="container-fluid" id="main-navbar">
 				<div class="navbar-header">
-					<button class="navbar-toggle" type="button" data-toggle="collapse" data-target=".bs-navbar-collapse">
+					<button class="navbar-toggle" type="button" aria-expanded="false" data-target=".bs-navbar-collapse">
 						<span class="sr-only">Toggle navigation</span>
 						<span class="icon-bar"></span>
 						<span class="icon-bar"></span>
@@ -17,7 +17,7 @@
 				<nav class="collapse navbar-collapse bs-navbar-collapse" role="navigation">
 					<ul class="nav navbar-nav" id="main-nav" data-selected="{{ page.selected-nav }}">
 						<li><a href="/#contact" data-target="#contact">Contact</a></li>
-						<li data-id="portfolio"><a href="/portfolio/" data-toggle="tooltip" data-placement="bottom" title="Check some of my recent work">Portfolio</a></li>
+						<li data-id="portfolio"><a href="/portfolio/" title="Check some of my recent work">Portfolio</a></li>
                         <li data-id="blog"><a href="/blog/">Blog</a>
                        {% if page.private %}
                        <li class="active"><a href="/checklists/">Checklists</a></li>
@@ -25,10 +25,10 @@
 
                    </ul>
                    <ul class="nav navbar-nav navbar-right">
-                       <li><a href="/cat/" data-toggle="tooltip" title="Versió en català" data-placement="bottom">cat</a></li>
-                       <li><a rel="me" data-toggle="tooltip" href="https://twitter.com/FerranSalguero" title="Follow me on Twitter @FerranSalguero" data-placement="bottom" aria-label="Twitter"><i class="fa fa-twitter"></i></a></li>
-                       <li><a rel="me" data-toggle="tooltip" href="https://es.linkedin.com/in/FerranSalguero" title="Connect with me on LinkeIn" data-placement="bottom" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a></li>
-                       <li><a rel="me" data-toggle="tooltip" href="{{ site.github.owner_url }}" title="Check some of my work on GitHub" data-placement="bottom" aria-label="GitHub"><i class="fa fa-github"></i></a></li>
+                       <li><a href="/cat/" title="Versió en català">cat</a></li>
+                       <li><a rel="me" href="https://twitter.com/FerranSalguero" title="Follow me on Twitter @FerranSalguero" aria-label="Twitter"><i class="fa fa-twitter"></i></a></li>
+                       <li><a rel="me" href="https://es.linkedin.com/in/FerranSalguero" title="Connect with me on LinkeIn" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a></li>
+                       <li><a rel="me" href="{{ site.github.owner_url }}" title="Check some of my work on GitHub" aria-label="GitHub"><i class="fa fa-github"></i></a></li>
                        <li><a rel="alternate" href="/atom.xml" aria-label="RSS feed"><i class="fa fa-rss"></i></a></li>
                    </ul>
                </nav>
